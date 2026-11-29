@@ -39,21 +39,20 @@ A personal project that demonstrates real-time state sync with WebSockets. Playe
 
 ### Installation & Run
 ```bash
-git clone https://github.com/patricnilackshan/Realtime-Scoreboard-App.git
-cd Realtime-Scoreboard-App
-
+git clone https://github.com/patricnilackshan/realtime-scoreboard-socketio.git
+cd realtime-scoreboard-socketio
 # Backend (http://localhost:5000)
-cd server
+cd backend
 npm install
 npm run dev        # or: npm start
 
 # Frontend (http://localhost:5173), in a second terminal
-cd client
+cd frontend
 npm install
 npm run dev
 ```
 
-Open http://localhost:5173 in several tabs or browsers and submit scores to watch them sync. The ports are constants in `server/server.js` (`BACKENDPORT`, `FRONTENDPORT`) and `client/src/main.jsx`.
+Open http://localhost:5173 in several tabs or browsers and submit scores to watch them sync. The ports are constants in `backend/server.js` (`BACKENDPORT`, `FRONTENDPORT`) and `frontend/src/main.jsx`.
 
 ## Usage
 
@@ -70,16 +69,16 @@ Scores are held in memory and reset when the server restarts.
 ## Project Structure
 
 ```
-Realtime-Scoreboard-App/
-├── client/                 # React + Vite front end
-│   ├── src/
-│   │   ├── App.jsx         # Form + live scoreboard
-│   │   ├── main.jsx        # Socket.IO client setup
-│   │   ├── component/      # Input component
-│   │   └── styles/
-│   └── vite.config.js
-└── server/
-    └── server.js           # Express + Socket.IO server
+realtime-scoreboard-socketio/
+├── backend/
+│   └── server.js           # Express + Socket.IO server
+└── frontend/               # React + Vite front end
+    ├── src/
+    │   ├── App.jsx         # Form + live scoreboard
+    │   ├── main.jsx        # Socket.IO client setup
+    │   ├── component/      # Input component
+    │   └── styles/
+    └── vite.config.js
 ```
 
 ## License
