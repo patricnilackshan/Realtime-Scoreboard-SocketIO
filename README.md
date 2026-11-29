@@ -39,8 +39,8 @@ A personal project that demonstrates real-time state sync with WebSockets. Playe
 
 ### Installation & Run
 ```bash
-git clone https://github.com/patricnilackshan/realtime-scoreboard-socketio.git
-cd realtime-scoreboard-socketio
+git clone https://github.com/patricnilackshan/Realtime-Scoreboard-SocketIO.git
+cd Realtime-Scoreboard-SocketIO
 # Backend (http://localhost:5000)
 cd backend
 npm install
@@ -69,7 +69,7 @@ Scores are held in memory and reset when the server restarts.
 ## Project Structure
 
 ```
-realtime-scoreboard-socketio/
+Realtime-Scoreboard-SocketIO/
 ├── backend/
 │   └── server.js           # Express + Socket.IO server
 └── frontend/               # React + Vite front end
