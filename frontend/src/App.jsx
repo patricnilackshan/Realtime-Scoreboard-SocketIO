@@ -1,4 +1,5 @@
-import React, { useState, useEffect } from "react";
+import { useState, useEffect } from "react";
+import PropTypes from "prop-types";
 import Input from "./component/Input";
 import "./styles/App.css";
 
@@ -86,5 +87,13 @@ function App({ socket }) {
     </div>
   );
 }
+
+App.propTypes = {
+  socket: PropTypes.shape({
+    on: PropTypes.func.isRequired,
+    off: PropTypes.func.isRequired,
+    emit: PropTypes.func.isRequired,
+  }).isRequired,
+};
 
 export default App;

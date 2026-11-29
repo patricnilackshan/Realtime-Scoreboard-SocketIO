@@ -52,7 +52,7 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:5173 in several tabs or browsers and submit scores to watch them sync. The ports are constants in `backend/server.js` (`BACKENDPORT`, `FRONTENDPORT`) and `frontend/src/main.jsx`.
+Open http://localhost:5173 in several tabs or browsers and submit scores to watch them sync. The ports are constants in `backend/server.js` (`BACKENDPORT`, `FRONTENDPORT`) and `frontend/src/socket.js` (`BACKEND_PORT`).
 
 ## Usage
 

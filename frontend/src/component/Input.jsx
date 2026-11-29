@@ -1,4 +1,4 @@
-import React from "react";
+import PropTypes from "prop-types";
 
 function Input({ name, placeholder, handleInput, type = "text", label }) {
   return (
@@ -15,5 +15,13 @@ function Input({ name, placeholder, handleInput, type = "text", label }) {
     </div>
   );
 }
+
+Input.propTypes = {
+  name: PropTypes.string.isRequired,
+  placeholder: PropTypes.string,
+  handleInput: PropTypes.func.isRequired,
+  type: PropTypes.string,
+  label: PropTypes.string,
+};
 
 export default Input;
