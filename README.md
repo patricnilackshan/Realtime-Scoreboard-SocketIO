@@ -75,7 +75,8 @@ realtime-scoreboard-socketio/
 └── frontend/               # React + Vite front end
     ├── src/
     │   ├── App.jsx         # Form + live scoreboard
-    │   ├── main.jsx        # Socket.IO client setup
+    │   ├── main.jsx        # Entry point: renders App
+    │   ├── socket.js       # Socket.IO client setup
     │   ├── component/      # Input component
     │   └── styles/
     └── vite.config.js
